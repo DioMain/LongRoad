@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59c884c68e2842243941d81c74d105da, type: 3}
   m_Name: PixelationFeature
   m_EditorClassIdentifier: LongRoad.Core::LongRoad.Core.RenderFeature.PixelationFeature
-  m_Active: 1
+  m_Active: 0
   settings:
     material: {fileID: 2100000, guid: aea9ef774bdef0748b77583a536489a7, type: 2}
-    injectionPoint: 550
+    injectionPoint: 600
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
