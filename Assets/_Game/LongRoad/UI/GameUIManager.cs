@@ -23,15 +23,5 @@ namespace LongRoad.UI
             Inventory = MainRoot.Q("inventory");
             Dialog = MainRoot.Q("dialog");
         }
-
-        public void Hide()
-        {
-
-        }
-
-        public void Show()
-        {
-
-        }
     }
 }

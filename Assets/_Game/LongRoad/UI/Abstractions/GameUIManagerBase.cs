@@ -43,6 +43,11 @@ namespace LongRoad.UI.Abstractions
             });
         }
 
+        public void SetActive(bool active)
+        {
+            Root.style.display = active ? DisplayStyle.Flex : DisplayStyle.None;
+        }
+
         public virtual void OnElementsInit() { }
     }
 }

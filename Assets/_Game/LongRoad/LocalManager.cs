@@ -69,7 +69,7 @@ namespace LongRoad
             Travel = new TravelService(Data);
             Money = new MoneyService(Data);
             Inventory = new InventoryService(Data, Persons);
-            Locations = new Services.LocationService(Data, Persons, Inventory, Travel, Money);
+            Locations = new Services.LocationService(Data, Persons, Travel, Money);
 
             foreach (var item in preset.StartingItems)
             {
@@ -79,11 +79,11 @@ namespace LongRoad
             sun.Init();
             background.Init();
             carModel.Init();
-            shop.Init();
 
             Pipeline = new GamePipeline.GamePipeline(Persons, Time, Travel, background, carModel, Data);
 
             ui.Init();
+            shop.Init();
 
             StartCoroutine(Pipeline.Run(this));
         }
