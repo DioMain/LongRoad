@@ -21,4 +21,22 @@ MonoBehaviour:
   EntertainmentMoodBonus: 10
   HasHospital: 0
   PriceForHospital: 0
-  ShopItems: []
+  ShopItems:
+  - Item: {fileID: 11400000, guid: 5dd00618eb7bfb64fb68ce56605c251d, type: 2}
+    Price: 20
+    MinStock: 5
+    MaxStock: 20
+    DiscountProbability: 0.1
+    DiscountSize: 0.223
+  - Item: {fileID: 11400000, guid: 47d908298a7bc5c4a8b8bed7f5717cfd, type: 2}
+    Price: 70
+    MinStock: 1
+    MaxStock: 4
+    DiscountProbability: 0.5
+    DiscountSize: 0.329
+  - Item: {fileID: 11400000, guid: adc12bffd9aa3ec4abee07d7190318fe, type: 2}
+    Price: 30
+    MinStock: 5
+    MaxStock: 12
+    DiscountProbability: 0.3
+    DiscountSize: 0.631

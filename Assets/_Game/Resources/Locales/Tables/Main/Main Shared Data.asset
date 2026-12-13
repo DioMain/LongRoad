@@ -119,6 +119,22 @@ MonoBehaviour:
     m_Key: hud_hotel
     m_Metadata:
       m_Items: []
+  - m_Id: 50185757052674048
+    m_Key: shop_buy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50190893254746112
+    m_Key: shop_price_counter_money
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50191013027291136
+    m_Key: shop_price_counter_car_weight
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50246131802218496
+    m_Key: shop-sold-out
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

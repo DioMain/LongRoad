@@ -1,5 +1,6 @@
 using LongRoad.Core.Scriptables;
 using System.Collections.Generic;
+using UnityEngine;
 
 namespace LongRoad.Core.Inventory
 {
@@ -25,9 +26,20 @@ namespace LongRoad.Core.Inventory
         public bool CanAdd(Item item, int count, float maxWeight)
         {
             if (item == null || count <= 0)
+            {
+                Debug.LogWarning("You tried add <= 0 items count");
                 return false;
+            }
 
-            return CurrentWeight + item.Weight * count <= maxWeight + WeightEpsilon;
+            var canAddByWeight = CurrentWeight + item.Weight * count <= maxWeight + WeightEpsilon;
+
+            if (!canAddByWeight)
+            {
+                Debug.Log("Failed to add item(s): car size overflow");
+                return false;
+            }
+
+            return true;
         }
 
         public bool TryAdd(Item item, int count, float maxWeight)

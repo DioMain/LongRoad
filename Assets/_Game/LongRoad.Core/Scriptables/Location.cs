@@ -26,8 +26,15 @@ namespace LongRoad.Core.Scriptables
     [Serializable]
     public struct LocationShopItem
     {
-        public int Price;
-        public int Limit;
         public Item Item;
+        public float Price;
+
+        public int MinStock;
+        public int MaxStock;
+
+        [Range(0f, 1f)]
+        public float DiscountProbability;
+        [Range(0f, 1f)]
+        public float DiscountSize;
     }
 }

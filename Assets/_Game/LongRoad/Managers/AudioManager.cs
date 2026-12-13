@@ -69,6 +69,15 @@ namespace LongRoad.Managers
             musicSource.Play();
         }
 
+        public void PauseMusic()
+        {
+            musicSource.Pause();
+        }
+        public void PlayMusic()
+        {
+            musicSource.Play();
+        }
+
         public void PlaySfx(CommonSfxClip commonSfx)
         {
             switch (commonSfx)

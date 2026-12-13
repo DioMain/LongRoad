@@ -122,6 +122,22 @@ MonoBehaviour:
     m_Localized: Hotel
     m_Metadata:
       m_Items: []
+  - m_Id: 50185757052674048
+    m_Localized: Buy
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50190893254746112
+    m_Localized: 'Money: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50191013027291136
+    m_Localized: 'Weight: {0}/{1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 50246131802218496
+    m_Localized: sold out
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

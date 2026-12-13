@@ -42,6 +42,8 @@ namespace LongRoad.UI.Elements
         private void ShopButton_clicked()
         {
             GameManager.Instance.Audio.PlaySfx(AudioManager.CommonSfxClip.Click);
+
+            Local.Shop.Enter();
         }
 
         private void Pipeline_OnPhaseChanged(IGamePhaseStrategy phase)

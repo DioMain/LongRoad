@@ -20,7 +20,7 @@ namespace LongRoad
         [SerializeField]
         private BackgroundManager background;
         [SerializeField]
-        private ShopManager shop;
+        private ShopUIManager shopUi;
         [SerializeField]
         private SunManager sun;
 
@@ -33,10 +33,11 @@ namespace LongRoad
         public TravelService Travel { get; private set; }
         public Services.LocationService Locations { get; private set; }
         public MoneyService Money { get; private set; }
+        public ShopService Shop { get; private set;  }
         public GameUIManager UI => ui;
         public CarModelManager CarModel => carModel;
         public BackgroundManager Background => background;
-        public ShopManager Shop => shop;
+        public ShopUIManager ShopUi => shopUi;
         public SunManager Sun => sun;
 
         public static NotificationUI Notification => Instance.UI.Notification;
@@ -70,6 +71,7 @@ namespace LongRoad
             Money = new MoneyService(Data);
             Inventory = new InventoryService(Data, Persons);
             Locations = new Services.LocationService(Data, Persons, Travel, Money);
+            Shop = new ShopService(Data, Travel, Inventory, Money);
 
             foreach (var item in preset.StartingItems)
             {
@@ -83,7 +85,7 @@ namespace LongRoad
             Pipeline = new GamePipeline.GamePipeline(Persons, Time, Travel, background, carModel, Data);
 
             ui.Init();
-            shop.Init();
+            shopUi.Init();
 
             StartCoroutine(Pipeline.Run(this));
         }

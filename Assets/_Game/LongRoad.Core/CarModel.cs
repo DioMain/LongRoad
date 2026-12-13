@@ -61,6 +61,11 @@ namespace LongRoad.Core
             SetState(CarModelState.Off);
         }
 
+        public void SetMute(bool mute)
+        {
+            carAudioSource.mute = mute;
+        }
+
         public IEnumerator SetState(CarModelState newState)
         {
             if (State == newState)
