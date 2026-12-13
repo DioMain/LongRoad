@@ -11,76 +11,61 @@ namespace LongRoad.UI.Elements
     {
         private readonly List<PartyPersonItemUI> _partyPersonItems = new();
 
-        [SerializeField]
-        private VisualTreeAsset personCardPrefab;
-
-        private VisualElement content;
-
         public override void Init()
         {
-            content = UI.Hud.Q("party-content");
+            UI.Hud.Q("party-content").Query("person-card").ForEach((card) =>
+            {
+                _partyPersonItems.Add(new PartyPersonItemUI(card));
+            });
 
-            Local.Persons.OnPersonAdded += People_OnPersonAdded;
-            Local.Persons.OnPersonRemoved += People_OnPersonRemoved;
+            Local.Persons.OnPersonAdded += PartyUpdatedHandler;
+            Local.Persons.OnPersonRemoved += PartyUpdatedHandler;
             Local.Persons.OnModifiersApplied += People_OnModifiersApplied;
 
-            EnsurePersonCards();
+            Refresh();
+        }
+
+        public void Refresh()
+        {
+            for (int i = 0; i < 4; i++)
+            {
+                var person = i < Local.Persons.Count() ? Local.Persons.People[i] : null;
+
+                _partyPersonItems[i].Person = person;
+            }
+
+            RefreshItems();
+        }
+
+        public void RefreshItems()
+        {
+            foreach (var item in _partyPersonItems.Where(i => i.Person != null))
+            {
+                item.Refresh();
+            }
+        }
+
+        private void PartyUpdatedHandler(PersonEntity _)
+        {
+            Refresh();
         }
 
         private void People_OnModifiersApplied()
         {
-            foreach (var item in _partyPersonItems)
-            {
-                item.UpdateStats();
-            }
-        }
-
-        private void People_OnPersonRemoved(PersonEntity _)
-        {
-            EnsurePersonCards();
-        }
-
-        private void People_OnPersonAdded(PersonEntity _)
-        {
-            EnsurePersonCards();
-        }
-
-        private void EnsurePersonCards()
-        {
-            if (_partyPersonItems.Count > 0)
-                DisposeCards();
-
-            foreach (var person in Local.Persons.People)
-            {
-                content.Add(personCardPrefab.Instantiate());
-                var root = content.Children().Last().Q("person-card");
-
-                var cardItem = new PartyPersonItemUI(root, person);
-
-                cardItem.UpdateStats();
-
-                _partyPersonItems.Add(cardItem);
-            }
-        }
-
-        private void DisposeCards()
-        {
-            foreach (var item in _partyPersonItems)
-            {
-                item.Dispose();
-            }
-
-            _partyPersonItems.Clear();
-            content.Clear();
+            RefreshItems();
         }
 
         public override void Dispose()
         {
-            Local.Persons.OnPersonAdded -= People_OnPersonAdded;
-            Local.Persons.OnPersonRemoved -= People_OnPersonRemoved;
+            Local.Persons.OnPersonAdded -= PartyUpdatedHandler;
+            Local.Persons.OnPersonRemoved -= PartyUpdatedHandler;
             Local.Persons.OnModifiersApplied -= People_OnModifiersApplied;
 
-            DisposeCards();
+            foreach (var item in _partyPersonItems)
+            {
+                item.Dispose();
+            }
+            _partyPersonItems.Clear();
         }
     }
 }

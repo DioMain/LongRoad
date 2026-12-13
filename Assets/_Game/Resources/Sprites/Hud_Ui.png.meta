@@ -303,10 +303,10 @@ TextureImporter:
       name: Hud_Ui_5
       rect:
         serializedVersion: 2
-        x: 3
-        y: 92
-        width: 69
-        height: 36
+        x: 2
+        y: 95
+        width: 36
+        height: 30
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -325,13 +325,13 @@ TextureImporter:
       name: Hud_Ui_6
       rect:
         serializedVersion: 2
-        x: 75
-        y: 114
-        width: 30
-        height: 10
+        x: 52
+        y: 120
+        width: 33
+        height: 8
       alignment: 9
       pivot: {x: 0, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 3, y: 0, z: 3, w: 0}
       customData: 
       outline: []
       physicsShape: []
@@ -347,13 +347,13 @@ TextureImporter:
       name: Hud_Ui_7
       rect:
         serializedVersion: 2
-        x: 75
-        y: 105
-        width: 30
+        x: 52
+        y: 110
+        width: 33
         height: 8
       alignment: 9
       pivot: {x: -0, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 3, y: 3, z: 3, w: 3}
       customData: 
       outline: []
       physicsShape: []
@@ -589,13 +589,13 @@ TextureImporter:
       name: Hud_Ui_18
       rect:
         serializedVersion: 2
-        x: 75
-        y: 96
-        width: 30
+        x: 52
+        y: 100
+        width: 33
         height: 8
       alignment: 9
       pivot: {x: 0, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      border: {x: 3, y: 3, z: 3, w: 3}
       customData: 
       outline: []
       physicsShape: []
@@ -748,7 +748,7 @@ TextureImporter:
         width: 4
         height: 19
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 2, z: 0, w: 2}
       customData: 
       outline: []
@@ -770,7 +770,7 @@ TextureImporter:
         width: 4
         height: 6
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 2, z: 0, w: 2}
       customData: 
       outline: []
@@ -792,7 +792,7 @@ TextureImporter:
         width: 17
         height: 17
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 4, y: 4, z: 4, w: 4}
       customData: 
       outline: []
@@ -814,7 +814,7 @@ TextureImporter:
         width: 93
         height: 47
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -836,7 +836,7 @@ TextureImporter:
         width: 37
         height: 37
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 10, y: 10, z: 8, w: 10}
       customData: 
       outline: []
@@ -858,7 +858,7 @@ TextureImporter:
         width: 26
         height: 26
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 5, y: 5, z: 5, w: 5}
       customData: 
       outline: []
@@ -867,6 +867,358 @@ TextureImporter:
       bones: []
       spriteID: 19b21da495ebee14f9ff8df4b880ecbb
       internalID: 1479018532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_31
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 117
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dd0b6314de02d54aaabc98708eaa975
+      internalID: -1149372727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_32
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 104
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63e63b2c49856ac4b8f116a35db9592f
+      internalID: 144910528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_33
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 91
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 909c813a6f7e6cd49b6a80d5135449e2
+      internalID: 36229303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_34
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 90
+        width: 33
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 3, y: 3, z: 3, w: 3}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c48b95ed811d32479159d31e58634ef
+      internalID: 328002863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_35
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 0
+        width: 90
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6be4dd6c296bbd942bf3bb420ab7092f
+      internalID: -583316714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_36
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e70785b801f88964eb8895ce0e772b61
+      internalID: -616459616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_37
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 0
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ad8a130693225545855a2c2747ab146
+      internalID: 1161259611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_38
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 47
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bc522254a7eb1046b64d0a4178c16b4
+      internalID: -691813743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_39
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 68
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cee7cd5c00854b418f2d6d97df8f5d5
+      internalID: -238750709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_40
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 68
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98a86e22ed8c54b458a457791a566241
+      internalID: -1291719421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_41
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 68
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71eb907c7b913b84bb8557dd3e3bb879
+      internalID: -199235704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_42
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 68
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 007f10f142e7c20489941dc7d7ad5da0
+      internalID: -1060849503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_43
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 85
+        width: 68
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25dc7a9a462fb4f49914d1ebfe13e86b
+      internalID: -840201524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_44
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 78
+        width: 68
+        height: 4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75a316d1e4defba4fa4709cece4ca852
+      internalID: 1247889434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_45
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 69
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ff3046c32557ac45a0206b4031161ab
+      internalID: 738193818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hud_Ui_46
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 60
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a771580ac8ec9644aab7fb097ee53f07
+      internalID: -445846661
       vertices: []
       indices: 
       edges: []
@@ -910,7 +1262,23 @@ TextureImporter:
       Hud_Ui_29: 1217179392
       Hud_Ui_3: 1213143178219758767
       Hud_Ui_30: 1479018532
+      Hud_Ui_31: -1149372727
+      Hud_Ui_32: 144910528
+      Hud_Ui_33: 36229303
+      Hud_Ui_34: 328002863
+      Hud_Ui_35: -583316714
+      Hud_Ui_36: -616459616
+      Hud_Ui_37: 1161259611
+      Hud_Ui_38: -691813743
+      Hud_Ui_39: -238750709
       Hud_Ui_4: 4271070227727408036
+      Hud_Ui_40: -1291719421
+      Hud_Ui_41: -199235704
+      Hud_Ui_42: -1060849503
+      Hud_Ui_43: -840201524
+      Hud_Ui_44: 1247889434
+      Hud_Ui_45: 738193818
+      Hud_Ui_46: -445846661
       Hud_Ui_5: 4785137545692993955
       Hud_Ui_6: -4800130394871839326
       Hud_Ui_7: 689782543450543863

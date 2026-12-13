@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="bar" style="flex-grow: 0; flex-direction: row;">
+        <ui:Image source="project://database/Assets/_Game/Resources/Sprites/Hud_Ui.png?fileID=-1149372727&amp;guid=29f49fac81d973c45bb244903a5f1ba8&amp;type=3#Hud_Ui_31" name="bar-icon" style="width: 33px;"/>
+        <ui:VisualElement style="flex-grow: 1; padding-left: 0; background-image: resource(&quot;Sprites/Hud_Ui#Hud_Ui_34&quot;); margin-left: 4px;">
+            <ui:VisualElement name="bar-line" style="flex-grow: 1; background-image: resource(&quot;Sprites/Hud_Ui#Hud_Ui_6&quot;); width: 79px;"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

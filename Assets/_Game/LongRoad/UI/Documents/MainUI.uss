@@ -89,12 +89,12 @@
 
 #distance-status {
     flex-grow: 0;
-    width: 437px;
-    background-image: resource("Sprites/Hud_Ui#Hud_Ui_17");
     padding-top: 30px;
     padding-right: 30px;
     padding-bottom: 30px;
     padding-left: 30px;
+    background-image: resource("Sprites/Hud_Ui#Hud_Ui_35");
+    width: 400px;
 }
 
 #reach-distance-text {
@@ -107,11 +107,11 @@
 #party-content {
     flex-grow: 0;
     min-width: 128px;
-    background-image: resource("Sprites/Hud_Ui#Hud_Ui_17");
     padding-top: 32px;
     padding-right: 32px;
     padding-bottom: 32px;
     padding-left: 32px;
+    background-image: none;
 }
 
 #inventory {

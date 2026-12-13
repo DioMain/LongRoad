@@ -1,14 +1,37 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/_Game/LongRoad/UI/Documents/PersonCard/person-card-styles.uss?fileID=7433441132597879392&amp;guid=e2c91fa68789f6842bf5bd093fe66360&amp;type=3#person-card-styles"/>
-    <ui:VisualElement name="person-card">
-        <ui:VisualElement name="" style="flex-grow: 1;">
-            <ui:Image source="project://database/Assets/_Game/Resources/Sprites/icons.png?fileID=2189712646507832853&amp;guid=b1cde689221903743afc69195caf2161&amp;type=3#icons_9" name="person-image"/>
+    <ui:VisualElement name="person-card" style="padding-top: 15px; padding-left: 16px; padding-right: 16px; padding-bottom: 12px; width: 373px;">
+        <ui:VisualElement name="" style="flex-grow: 0; width: 149px;">
+            <ui:Image enabled="true" source="project://database/Assets/_Game/Resources/Sprites/Chars.png?fileID=504821014944765997&amp;guid=7804c05492110624687f76e690bf6067&amp;type=3#Chars_8" name="person-image">
+                <ui:Image source="project://database/Assets/_Game/Resources/Sprites/Hud_Ui.png?fileID=4785137545692993955&amp;guid=29f49fac81d973c45bb244903a5f1ba8&amp;type=3#Hud_Ui_5" scale-mode="ScaleToFit" name="" style="flex-grow: 1;"/>
+            </ui:Image>
+            <ui:Label text="Person" name="person-name-label" class="text"/>
         </ui:VisualElement>
-        <ui:VisualElement style="flex-grow: 0; width: 135px; padding-top: 17px; position: relative; height: 100%; padding-right: 4px;">
-            <ui:VisualElement name="person-heal-bar" style="overflow: visible;"/>
-            <ui:VisualElement name="person-hunger-bar"/>
-            <ui:VisualElement name="person-mood-bar"/>
+        <ui:VisualElement style="flex-grow: 1; padding-top: 8px; padding-bottom: 8px; padding-right: 16px; padding-left: 0; justify-content: space-around;">
+            <ui:VisualElement name="heal-bar" template="bar" style="height: 36px;">
+                <ui:VisualElement name="" style="flex-grow: 0; flex-direction: row;">
+                    <ui:Image source="project://database/Assets/_Game/Resources/Sprites/Hud_Ui.png?fileID=-1149372727&amp;guid=29f49fac81d973c45bb244903a5f1ba8&amp;type=3#Hud_Ui_31" name="" style="width: 36px;"/>
+                    <ui:VisualElement style="flex-grow: 1; padding-left: 0; background-image: resource(&quot;Sprites/Hud_Ui#Hud_Ui_34&quot;); margin-left: 4px;">
+                        <ui:VisualElement name="bar-line" style="flex-grow: 1; background-image: resource(&quot;Sprites/Hud_Ui#Hud_Ui_6&quot;); width: 79px;"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="hunger-bar" template="bar" style="height: 36px;">
+                <ui:VisualElement name="" style="flex-grow: 0; flex-direction: row;">
+                    <ui:Image source="project://database/Assets/_Game/Resources/Sprites/Hud_Ui.png?fileID=144910528&amp;guid=29f49fac81d973c45bb244903a5f1ba8&amp;type=3#Hud_Ui_32" name="" style="width: 36px;"/>
+                    <ui:VisualElement style="flex-grow: 1; padding-left: 0; background-image: resource(&quot;Sprites/Hud_Ui#Hud_Ui_34&quot;); margin-left: 4px;">
+                        <ui:VisualElement name="bar-line" style="flex-grow: 1; background-image: resource(&quot;Sprites/Hud_Ui#Hud_Ui_7&quot;); width: 80%;"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="mood-bar" template="bar" style="height: 36px;">
+                <ui:VisualElement name="" style="flex-grow: 0; flex-direction: row;">
+                    <ui:Image source="project://database/Assets/_Game/Resources/Sprites/Hud_Ui.png?fileID=36229303&amp;guid=29f49fac81d973c45bb244903a5f1ba8&amp;type=3#Hud_Ui_33" name="" style="width: 36px;"/>
+                    <ui:VisualElement style="flex-grow: 1; padding-left: 0; background-image: resource(&quot;Sprites/Hud_Ui#Hud_Ui_34&quot;); margin-left: 4px;">
+                        <ui:VisualElement name="bar-line" style="flex-grow: 1; background-image: resource(&quot;Sprites/Hud_Ui#Hud_Ui_18&quot;); width: 79px;"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:VisualElement>
         </ui:VisualElement>
-        <ui:Image source="project://database/Assets/_Game/Resources/Sprites/Hud_Ui.png?fileID=4785137545692993955&amp;guid=29f49fac81d973c45bb244903a5f1ba8&amp;type=3#Hud_Ui_5" style="position: absolute; flex-grow: 1; width: 100%; height: 100%;"/>
     </ui:VisualElement>
 </ui:UXML>

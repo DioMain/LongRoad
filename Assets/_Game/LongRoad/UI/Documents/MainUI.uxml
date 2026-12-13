@@ -1,4 +1,5 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Template name="person-card" src="project://database/Assets/_Game/LongRoad/UI/Documents/PersonCard/person-card.uxml?fileID=9197481963319205126&amp;guid=3a7bb3bd40a404b4999df33083ff9fc4&amp;type=3#person-card"/>
     <Style src="project://database/Assets/_Game/LongRoad/UI/Documents/MainUI.uss?fileID=7433441132597879392&amp;guid=9d5c4b3a2e1f0d9c8b7a695847362514&amp;type=3#MainUI"/>
     <Style src="project://database/Assets/_Game/LongRoad/UI/Documents/SharedStyles.uss?fileID=7433441132597879392&amp;guid=dc8a010e021c2594baa1fdf5ae619031&amp;type=3#SharedStyles"/>
     <ui:VisualElement name="main-root" picking-mode="Ignore" enabled="true">
@@ -52,22 +53,27 @@
                 </ui:Button>
             </ui:VisualElement>
             <ui:VisualElement name="bottom-panel" style="flex-grow: 0; justify-content: flex-end;">
-                <ui:VisualElement name="" style="flex-grow: 0; height: 110px; margin-bottom: 12px; flex-direction: row; justify-content: flex-end;">
-                    <ui:Button text="Button" name="go-button" class="button" style="width: 442px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; display: none;">
+                <ui:VisualElement name="" style="flex-grow: 0; height: 100px; margin-bottom: 12px; flex-direction: row; justify-content: flex-end;">
+                    <ui:Button text="Button" name="go-button" class="button" style="width: 390px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; display: flex; color: rgb(238, 195, 154);">
                         <Bindings>
                             <UnityEngine.Localization.LocalizedString property="text" table="GUID:87861cec3d9b57048a524b00d4259aed" entry="Id(1094305792000)"/>
                         </Bindings>
                     </ui:Button>
                 </ui:VisualElement>
-                <ui:VisualElement style="flex-grow: 0; height: 220px; flex-direction: row; justify-content: space-between; flex-shrink: 0;">
-                    <ui:VisualElement name="party-content" style="flex-direction: row;"/>
-                    <ui:VisualElement name="distance-status">
-                        <ui:Label text="Пройденное расстояние" name="distance-status-label" class="text" style="color: rgb(235, 192, 145); -unity-text-align: upper-center; font-size: 32px; margin-top: 24px;">
+                <ui:VisualElement style="flex-grow: 0; height: 190px; flex-direction: row; justify-content: space-between; flex-shrink: 0;">
+                    <ui:VisualElement name="party-content" style="flex-direction: row; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;">
+                        <ui:Instance template="person-card"/>
+                        <ui:Instance template="person-card"/>
+                        <ui:Instance template="person-card"/>
+                        <ui:Instance template="person-card"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="distance-status" style="width: 390px;">
+                        <ui:Label text="Пройденное расстояние" name="distance-status-label" class="text" style="color: rgb(188, 139, 86); -unity-text-align: upper-center; font-size: 29px; margin-top: 24px;">
                             <Bindings>
                                 <UnityEngine.Localization.LocalizedString property="text" table="GUID:87861cec3d9b57048a524b00d4259aed" entry="Id(269059844554752)"/>
                             </Bindings>
                         </ui:Label>
-                        <ui:Label text="1500 КМ" name="reach-distance-text" class="text"/>
+                        <ui:Label text="1500 КМ" name="reach-distance-text" class="text" style="color: rgb(188, 139, 86);"/>
                     </ui:VisualElement>
                 </ui:VisualElement>
             </ui:VisualElement>

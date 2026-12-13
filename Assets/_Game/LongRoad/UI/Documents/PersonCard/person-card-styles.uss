@@ -8,6 +8,7 @@
     margin-left: 0;
     flex-direction: row;
     align-items: stretch;
+    background-image: resource("Sprites/Hud_Ui#Hud_Ui_4");
 }
 
 .person-card-hovered {
@@ -58,8 +59,20 @@
 #person-image {
     flex-grow: 1;
     visibility: visible;
-    padding-top: 13px;
-    padding-right: 13px;
-    padding-bottom: 13px;
-    padding-left: 13px;
+    height: auto;
+    padding-left: 4px;
+    padding-bottom: 0;
+    padding-right: 4px;
+    padding-top: 4px;
+    width: auto;
+}
+
+#person-name-label {
+    margin-top: 0;
+    margin-bottom: 4px;
+    padding-bottom: 2px;
+    padding-top: 0;
+    font-size: 26px;
+    height: auto;
+    -unity-text-align: middle-center;
 }

@@ -1,59 +1,87 @@
 ﻿using LongRoad.Core;
-using LongRoad.Core.Scriptables;
 using System;
-using System.Collections.Generic;
 using UnityEngine.UIElements;
 
 namespace LongRoad.UI.Elements.Models
 {
     public class PartyPersonItemUI : IDisposable
     {
-        private readonly PersonEntity _person;
+        private PersonEntity person;
+        public PersonEntity Person
+        {
+            get => person;
+            set
+            {
+                if (person != null)
+                    person.OnStatsChanged -= Person_OnStatsChanged;
 
-        public string PersonTag => _person.Prototype.Tag;
+                if (value != null)
+                {
+                    root.style.display = DisplayStyle.Flex;
+                    value.OnStatsChanged += Person_OnStatsChanged;
+                }
+                else
+                {
+                    root.style.display = DisplayStyle.None;
+                }
+
+                person = value;
+            }
+        }
+
+        public string PersonTag => Person?.Prototype.Tag;
 
         private Image image;
         private VisualElement healBar;
         private VisualElement hungerBar;
         private VisualElement moodBar;
+        private Label nameLabel;
+        private VisualElement root;
 
-        public PartyPersonItemUI(VisualElement root, PersonEntity person)
+        public PartyPersonItemUI(VisualElement root)
         {
-            _person = person;
+            this.root = root;
 
             image = root.Q<Image>("person-image");
 
-            healBar = root.Q("person-heal-bar");
-            hungerBar = root.Q("person-hunger-bar");
-            moodBar = root.Q("person-mood-bar");
+            healBar = root.Q("heal-bar").Q("bar-line");
+            hungerBar = root.Q("hunger-bar").Q("bar-line");
+            moodBar = root.Q("mood-bar").Q("bar-line");
 
-            person.OnStatsChanged += Person_OnStatsChanged;
+            nameLabel = root.Q<Label>("person-name-label");
 
-            UpdateStats();
+            root.style.display = DisplayStyle.None;
+
+            Refresh();
         }
 
         private void Person_OnStatsChanged(PersonEntity person)
         {
-            UpdateStats();
+            Refresh();
         }
 
-        public void UpdateStats()
+        public void Refresh()
         {
-            image.sprite = _person.Prototype.Sprite;
+            if (Person == null)
+                return;
 
-            var healRadio = _person.Heal / (float)_person.Prototype.DefaultHeal;
+            image.sprite = Person.Prototype.Sprite;
+            nameLabel.text = Person.Prototype.GetName(GameManager.L);
+
+            var healRadio = Person.Heal / (float)Person.Prototype.DefaultHeal;
             healBar.style.width = Length.Percent(healRadio * 100f);
 
-            var hungerRadio = _person.Hunger / (float)_person.Prototype.DefaultHunger;
+            var hungerRadio = Person.Hunger / (float)Person.Prototype.DefaultHunger;
             hungerBar.style.width = Length.Percent(hungerRadio * 100f);
 
-            var moodRadio = _person.Mood / (float)_person.Prototype.DefaultMood;
+            var moodRadio = Person.Mood / (float)Person.Prototype.DefaultMood;
             moodBar.style.width = Length.Percent(moodRadio * 100f);
         }
 
         public void Dispose()
-        {
-            _person.OnStatsChanged -= Person_OnStatsChanged;
+        { 
+            if (person != null)
+                Person.OnStatsChanged -= Person_OnStatsChanged;
         }
     }
 }

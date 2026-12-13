@@ -1235,8 +1235,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 68.2, y: -20.76}
-  m_SizeDelta: {x: 92.32, y: 20.09}
+  m_AnchoredPosition: {x: 63.293, y: -20.76}
+  m_SizeDelta: {x: 102.13, y: 20.09}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &367561025
 MonoBehaviour:
@@ -1258,7 +1258,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0412\u0435\u0441: 200/200"
+  m_text: 'weight: 200/200'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 1fa56ed2362cf864d92fa35eea36e098, type: 2}
   m_sharedMaterial: {fileID: 1881107480446232378, guid: 1fa56ed2362cf864d92fa35eea36e098, type: 2}
@@ -1825,7 +1825,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3dad2094c7cffd246a89fbfab7f22530, type: 3}
   m_Name: 
   m_EditorClassIdentifier: LongRoad::LongRoad.UI.Elements.PartyUI
-  personCardPrefab: {fileID: 9197481963319205126, guid: 3a7bb3bd40a404b4999df33083ff9fc4, type: 3}
 --- !u!114 &530290861
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2560,7 +2559,7 @@ Transform:
   m_GameObject: {fileID: 639429925}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1.89467, y: -0.26801, z: 0}
+  m_LocalPosition: {x: 1.89467, y: 0.4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2893,7 +2892,7 @@ Transform:
   m_GameObject: {fileID: 759802350}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 90.89467, y: -0.26801, z: 0}
+  m_LocalPosition: {x: 90.89467, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3107,7 +3106,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &836685209
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3483,7 +3482,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: -167, y: 19.77}
-  m_SizeDelta: {x: 0, y: 405.81}
+  m_SizeDelta: {x: 220, y: 405.81}
   m_Pivot: {x: 0.5, y: 0.58599144}
 --- !u!114 &975749653
 MonoBehaviour:
@@ -4504,7 +4503,7 @@ RectTransform:
   m_Father: {fileID: 1524506489}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: -0.000015258789}
   m_SizeDelta: {x: 0, y: -0.000076294}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -4852,7 +4851,7 @@ Transform:
   m_GameObject: {fileID: 1289672592}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 89.39467, y: -0.26801, z: 0}
+  m_LocalPosition: {x: 89.39467, y: 0.4, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4967,7 +4966,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: -0.00038146973}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: -156.78}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &1322761098
 MonoBehaviour:
@@ -5283,7 +5282,7 @@ Transform:
   m_GameObject: {fileID: 1500000001}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.75, y: -2, z: 0}
+  m_LocalPosition: {x: -3.75, y: -1.72, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5755,8 +5754,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -29.283, y: -20.76}
-  m_SizeDelta: {x: 102.64, y: 20.09}
+  m_AnchoredPosition: {x: -34.19, y: -20.76}
+  m_SizeDelta: {x: 92.83, y: 20.09}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1840665945
 MonoBehaviour:
@@ -6732,7 +6731,7 @@ Transform:
   m_GameObject: {fileID: 2069482938}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 3.5, y: -0.26801, z: 0}
+  m_LocalPosition: {x: 3.5, y: -0.000000029802322, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
