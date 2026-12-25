@@ -90,3 +90,31 @@
     padding-top: 8px;
     padding-bottom: 8px;
 }
+
+#unity-dragger {
+    background-image: resource("Sprites/Hud_Ui#Hud_Ui_25");
+}
+
+#unity-tracker {
+    background-image: resource("Sprites/Hud_Ui#Hud_Ui_24");
+    background-color: rgba(0, 0, 0, 0);
+    margin-right: 0;
+    margin-left: 0;
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+}
+
+#unity-high-button {
+    display: none;
+}
+
+#unity-low-button {
+    display: none;
+}
+
+#unity-slider {
+    margin-top: 0;
+    margin-bottom: 0;
+}

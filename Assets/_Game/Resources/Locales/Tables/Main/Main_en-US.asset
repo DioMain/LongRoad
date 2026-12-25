@@ -59,31 +59,31 @@ MonoBehaviour:
     m_Metadata:
       m_Items: []
   - m_Id: 1040325899796480
-    m_Localized: Monday
+    m_Localized: Mo
     m_Metadata:
       m_Items: []
   - m_Id: 1040531286474752
-    m_Localized: Tuesday
+    m_Localized: Tu
     m_Metadata:
       m_Items: []
   - m_Id: 1040533375238144
-    m_Localized: Wednesday
+    m_Localized: We
     m_Metadata:
       m_Items: []
   - m_Id: 1040534688055296
-    m_Localized: Thursday
+    m_Localized: Th
     m_Metadata:
       m_Items: []
   - m_Id: 1041003560910848
-    m_Localized: Friday
+    m_Localized: Fr
     m_Metadata:
       m_Items: []
   - m_Id: 1041005490290688
-    m_Localized: Saturday
+    m_Localized: Sa
     m_Metadata:
       m_Items: []
   - m_Id: 1041006496923648
-    m_Localized: Sunday
+    m_Localized: su
     m_Metadata:
       m_Items: []
   - m_Id: 1041486002339840

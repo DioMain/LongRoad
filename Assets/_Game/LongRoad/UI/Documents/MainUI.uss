@@ -53,26 +53,18 @@
     padding-top: 38px;
 }
 
-#main-info {
-    flex-grow: 1;
-    background-image: resource("Sprites/Hud_Ui#Hud_Ui_0");
-    flex-direction: row;
-    gap: 8px;
-}
 
-#main-info > VisualElement {
-    padding: 32px 12px 32px 12px;
-}
 
 #money {
     background-image: resource("Sprites/Hud_Ui#Hud_Ui_1");
     flex-grow: 0;
     width: 330px;
     flex-direction: row;
-    padding-left: 24px;
     padding-top: 24px;
     padding-right: 24px;
     padding-bottom: 24px;
+    justify-content: space-between;
+    padding-left: 40px;
 }
 
 #inventory-button {
@@ -212,4 +204,9 @@
     padding-right: 16px;
     display: flex;
     width: 100%;
+}
+
+#left-side {
+    width: auto;
+    flex-grow: 0;
 }

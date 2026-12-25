@@ -29,7 +29,7 @@ namespace LongRoad.UI.Elements
         public void OnDayChanged(int day)
         {
             var calendar = calendarSprites[Random.Range(0, calendarSprites.Length)];
-            var dayText = Game.Localization.GetMainString("hud_day", new[] { (day + 1).ToString() });
+            var dayText = (day + 1).ToString();
             var weekDayText = Game.Localization.GetMainString(GetWeekDayKey(day));
 
             dayImage.sprite = calendar;
